@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Accessible Photo Site</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* =========================
+   GENERAL STYLES
+========================= */
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background: #f4f4f4;
+}
+
+h1, h2{
+    text-align: center;
+}
+
+/* =========================
+   SKIP TO MAIN
+========================= */
+.skip-link{
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    text-decoration: none;
+    z-index: 100;
+}
+
+.skip-link:focus{
+    top: 10px;
+}
+
+/* =========================
+   NAVIGATION (FLEX)
+========================= */
+nav{
+    background: #333;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li{
+    margin: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+nav a:hover{
+    background: #555;
+    transition: background 0.3s ease;
+}
+
+/* =========================
+   GRID SECTION
+========================= */
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.grid img{
+    width: 100%;
+    border: 3px solid #333;
+    padding: 5px;
+    border-radius: 15px;
+}
+
+/* nth-child example */
+.grid img:nth-child(even){
+    border-radius: 50%;
+}
+
+/* =========================
+   IMAGE HOVER
+========================= */
+.grid img:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer{
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<a href="#main" class="skip-link">Skip to Main Content</a>
+
+<nav>
+<ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Gallery</a></li>
+    <li><a href="#">About</a></li>
+</ul>
+</nav>
+
+<main id="main">
+<h1>My Photo Gallery</h1>
+
+<section class="grid">
+    <img src="https://picsum.photos/400/300?1" alt="Landscape photo 1">
+    <img src="https://picsum.photos/400/300?2" alt="Landscape photo 2">
+    <img src="https://picsum.photos/400/300?3" alt="Landscape photo 3">
+    <img src="https://picsum.photos/400/300?4" alt="Landscape photo 4">
+    <img src="https://picsum.photos/400/300?5" alt="Landscape photo 5">
+</section>
+
+<p style="padding:20px; text-align:center;">
+This site demonstrates accessibility, responsive layout, grid, flexbox,
+hover effects, and proper semantic HTML.
+</p>
+</main>
+
+<footer>
+<p>© 2025 My Accessible Website</p>
+</footer>
+
+</body>
+</html>
